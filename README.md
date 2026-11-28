@@ -1,5 +1,7 @@
 # Hand Surfer
 
+Long sessions at a keyboard and mouse keep your wrists and fingers in the same tense positions for hours. Hand Surfer turns a short break into exercise for them. You play a simple game using only hand gestures, and each gesture stretches, bends or relaxes your fingers and wrists. That eases the strain and makes taking a break more fun.
+
 Play an endless-runner game (running in BlueStacks) with your hands. A webcam tracks both hands with MediaPipe, a small neural network classifies the gesture, and the matching arrow key or Space is sent to the game.
 
 ## Demo
